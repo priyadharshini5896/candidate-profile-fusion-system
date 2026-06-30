@@ -1,0 +1,19 @@
+{
+    "include_fields": [
+        "candidate_id",
+        "name",
+        "email",
+        "phone",
+        "skills",
+        "experience",
+        "confidence_score",
+        "provenance"
+    ],
+    "rename": {
+        "name": "full_name"
+    },
+    
+    "include_confidence": true,
+    "include_provenance": false,
+    "missing_value": "null"
+}
